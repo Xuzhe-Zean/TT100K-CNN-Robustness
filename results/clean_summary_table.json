@@ -1,0 +1,242 @@
+[
+  {
+    "model_key": "alexnet_A_clean",
+    "backbone": "alexnet",
+    "version": "A_clean",
+    "clean_accuracy": 0.9307923771313942,
+    "clean_recall_macro": 0.7410115805910836,
+    "clean_f1_macro": 0.70047319438607
+  },
+  {
+    "model_key": "alexnet_B_high_noise",
+    "backbone": "alexnet",
+    "version": "B_high_noise",
+    "clean_accuracy": 0.9338014042126379,
+    "clean_recall_macro": 0.7144276456955255,
+    "clean_f1_macro": 0.6801347695214012
+  },
+  {
+    "model_key": "alexnet_B_low_noise",
+    "backbone": "alexnet",
+    "version": "B_low_noise",
+    "clean_accuracy": 0.9368104312938816,
+    "clean_recall_macro": 0.7386268981276721,
+    "clean_f1_macro": 0.7183163154354323
+  },
+  {
+    "model_key": "alexnet_B_medium_noise",
+    "backbone": "alexnet",
+    "version": "B_medium_noise",
+    "clean_accuracy": 0.9358074222668004,
+    "clean_recall_macro": 0.7572739726471843,
+    "clean_f1_macro": 0.727083803259743
+  },
+  {
+    "model_key": "alexnet_C_high_low_contrast",
+    "backbone": "alexnet",
+    "version": "C_high_low_contrast",
+    "clean_accuracy": 0.9267803410230692,
+    "clean_recall_macro": 0.7190932884624835,
+    "clean_f1_macro": 0.6752936573648526
+  },
+  {
+    "model_key": "alexnet_C_low_contrast",
+    "backbone": "alexnet",
+    "version": "C_low_contrast",
+    "clean_accuracy": 0.9348044132397192,
+    "clean_recall_macro": 0.7531320282105727,
+    "clean_f1_macro": 0.7096970994434274
+  },
+  {
+    "model_key": "alexnet_C_medium_low_contrast",
+    "backbone": "alexnet",
+    "version": "C_medium_low_contrast",
+    "clean_accuracy": 0.9067201604814443,
+    "clean_recall_macro": 0.6256127511489614,
+    "clean_f1_macro": 0.5844986699312551
+  },
+  {
+    "model_key": "alexnet_D_high_noise_high_low_contrast",
+    "backbone": "alexnet",
+    "version": "D_high_noise_high_low_contrast",
+    "clean_accuracy": 0.9327983951855566,
+    "clean_recall_macro": 0.7465276827428584,
+    "clean_f1_macro": 0.7188531428800624
+  },
+  {
+    "model_key": "alexnet_D_low_noise_low_contrast",
+    "backbone": "alexnet",
+    "version": "D_low_noise_low_contrast",
+    "clean_accuracy": 0.925777331995988,
+    "clean_recall_macro": 0.696390543179093,
+    "clean_f1_macro": 0.6649450023887704
+  },
+  {
+    "model_key": "alexnet_D_medium_noise_medium_low_contrast",
+    "backbone": "alexnet",
+    "version": "D_medium_noise_medium_low_contrast",
+    "clean_accuracy": 0.9277833500501504,
+    "clean_recall_macro": 0.7544098570328382,
+    "clean_f1_macro": 0.7146787390472781
+  },
+  {
+    "model_key": "resnet18_A_clean",
+    "backbone": "resnet18",
+    "version": "A_clean",
+    "clean_accuracy": 0.9438314944834504,
+    "clean_recall_macro": 0.7746997890187463,
+    "clean_f1_macro": 0.740856842048118
+  },
+  {
+    "model_key": "resnet18_B_high_noise",
+    "backbone": "resnet18",
+    "version": "B_high_noise",
+    "clean_accuracy": 0.9488465396188566,
+    "clean_recall_macro": 0.7650017067294075,
+    "clean_f1_macro": 0.7396892349630477
+  },
+  {
+    "model_key": "resnet18_B_low_noise",
+    "backbone": "resnet18",
+    "version": "B_low_noise",
+    "clean_accuracy": 0.9558676028084253,
+    "clean_recall_macro": 0.7855805493151943,
+    "clean_f1_macro": 0.7630469147265221
+  },
+  {
+    "model_key": "resnet18_B_medium_noise",
+    "backbone": "resnet18",
+    "version": "B_medium_noise",
+    "clean_accuracy": 0.9578736208625878,
+    "clean_recall_macro": 0.776181055439894,
+    "clean_f1_macro": 0.7571942256727567
+  },
+  {
+    "model_key": "resnet18_C_high_low_contrast",
+    "backbone": "resnet18",
+    "version": "C_high_low_contrast",
+    "clean_accuracy": 0.9498495486459378,
+    "clean_recall_macro": 0.7656594530250813,
+    "clean_f1_macro": 0.7330962659958423
+  },
+  {
+    "model_key": "resnet18_C_low_contrast",
+    "backbone": "resnet18",
+    "version": "C_low_contrast",
+    "clean_accuracy": 0.9568706118355065,
+    "clean_recall_macro": 0.8073285258010741,
+    "clean_f1_macro": 0.7800280476587929
+  },
+  {
+    "model_key": "resnet18_C_medium_low_contrast",
+    "backbone": "resnet18",
+    "version": "C_medium_low_contrast",
+    "clean_accuracy": 0.9608826479438315,
+    "clean_recall_macro": 0.8021041396184959,
+    "clean_f1_macro": 0.7767148286580644
+  },
+  {
+    "model_key": "resnet18_D_high_noise_high_low_contrast",
+    "backbone": "resnet18",
+    "version": "D_high_noise_high_low_contrast",
+    "clean_accuracy": 0.9658976930792377,
+    "clean_recall_macro": 0.8447705492923612,
+    "clean_f1_macro": 0.820516006822076
+  },
+  {
+    "model_key": "resnet18_D_low_noise_low_contrast",
+    "backbone": "resnet18",
+    "version": "D_low_noise_low_contrast",
+    "clean_accuracy": 0.9418254764292878,
+    "clean_recall_macro": 0.7760946914929889,
+    "clean_f1_macro": 0.754002978116592
+  },
+  {
+    "model_key": "resnet18_D_medium_noise_medium_low_contrast",
+    "backbone": "resnet18",
+    "version": "D_medium_noise_medium_low_contrast",
+    "clean_accuracy": 0.9558676028084253,
+    "clean_recall_macro": 0.7990679355848385,
+    "clean_f1_macro": 0.7794743121453823
+  },
+  {
+    "model_key": "vgg16_A_clean",
+    "backbone": "vgg16",
+    "version": "A_clean",
+    "clean_accuracy": 0.9518555667001003,
+    "clean_recall_macro": 0.7930880946152435,
+    "clean_f1_macro": 0.7472038276396067
+  },
+  {
+    "model_key": "vgg16_B_high_noise",
+    "backbone": "vgg16",
+    "version": "B_high_noise",
+    "clean_accuracy": 0.9638916750250752,
+    "clean_recall_macro": 0.8451401093787866,
+    "clean_f1_macro": 0.8291669015655592
+  },
+  {
+    "model_key": "vgg16_B_low_noise",
+    "backbone": "vgg16",
+    "version": "B_low_noise",
+    "clean_accuracy": 0.9608826479438315,
+    "clean_recall_macro": 0.8159302949776053,
+    "clean_f1_macro": 0.7907911305337978
+  },
+  {
+    "model_key": "vgg16_B_medium_noise",
+    "backbone": "vgg16",
+    "version": "B_medium_noise",
+    "clean_accuracy": 0.9638916750250752,
+    "clean_recall_macro": 0.8739259891332848,
+    "clean_f1_macro": 0.8527805121520828
+  },
+  {
+    "model_key": "vgg16_C_high_low_contrast",
+    "backbone": "vgg16",
+    "version": "C_high_low_contrast",
+    "clean_accuracy": 0.9618856569709128,
+    "clean_recall_macro": 0.8384071881910969,
+    "clean_f1_macro": 0.8145667867231626
+  },
+  {
+    "model_key": "vgg16_C_low_contrast",
+    "backbone": "vgg16",
+    "version": "C_low_contrast",
+    "clean_accuracy": 0.9679037111334002,
+    "clean_recall_macro": 0.845599689536824,
+    "clean_f1_macro": 0.822827892812726
+  },
+  {
+    "model_key": "vgg16_C_medium_low_contrast",
+    "backbone": "vgg16",
+    "version": "C_medium_low_contrast",
+    "clean_accuracy": 0.9618856569709128,
+    "clean_recall_macro": 0.846208429499526,
+    "clean_f1_macro": 0.8077830685463416
+  },
+  {
+    "model_key": "vgg16_D_high_noise_high_low_contrast",
+    "backbone": "vgg16",
+    "version": "D_high_noise_high_low_contrast",
+    "clean_accuracy": 0.9578736208625878,
+    "clean_recall_macro": 0.800992366440721,
+    "clean_f1_macro": 0.760324862100161
+  },
+  {
+    "model_key": "vgg16_D_low_noise_low_contrast",
+    "backbone": "vgg16",
+    "version": "D_low_noise_low_contrast",
+    "clean_accuracy": 0.9648946840521565,
+    "clean_recall_macro": 0.8589412384439635,
+    "clean_f1_macro": 0.8255034737461476
+  },
+  {
+    "model_key": "vgg16_D_medium_noise_medium_low_contrast",
+    "backbone": "vgg16",
+    "version": "D_medium_noise_medium_low_contrast",
+    "clean_accuracy": 0.958876629889669,
+    "clean_recall_macro": 0.8351437805111247,
+    "clean_f1_macro": 0.807645427368299
+  }
+]
