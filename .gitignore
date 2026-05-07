@@ -1,0 +1,39 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE files
+.vscode/
+.idea/
+
+# Dataset folders
+picture/
+tt100k_classification_dataset/
+data/
+dataset/
+
+# Training output folders and model weights
+runs_baseline_A/
+runs_baseline_B_*/
+saved_models/
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Word/process files
+*.doc
+*.docx
